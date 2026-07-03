@@ -1,0 +1,60 @@
+{
+  "name": "Taxi Fare Analysis Theme",
+  "dataColors": [
+    "#FFC107",
+    "#212121",
+    "#FF9800",
+    "#4CAF50",
+    "#03A9F4",
+    "#9C27B0",
+    "#F44336",
+    "#607D8B"
+  ],
+  "background": "#F8F9FA",
+  "foreground": "#212121",
+  "tableAccent": "#FFC107",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 16,
+            "color": {
+              "solid": {
+                "color": "#212121"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#212121"
+              }
+            },
+            "fontSize": 11
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#F8F9FA"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
