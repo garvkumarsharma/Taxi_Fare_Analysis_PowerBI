@@ -61,17 +61,26 @@ Or download and explore it yourself: [`TaxiFair_Report-PowerBI.pbix`](./TaxiFair
 
 > 📷 *Screenshots go here — add each page as you finalize it.*
 
-| Page | Preview |
-|---|---|
-| **Homepage** | `![Homepage](./assets/homepage.png)` |
-| **Overview** | `![Overview](./assets/overview.png)` |
-| **Vehicle Type** | `![Vehicle Type](./assets/vehicle_type.png)` |
-| **Revenue** | `![Revenue](./assets/revenue.png)` |
-| **Cancellation** | `![Cancellation](./assets/cancellation.png)` |
-| **Rating** | `![Rating](./assets/rating.png)` |
-| **Summary** | `![Summary](./assets/summary.png)` |
+### 🏠 Homepage
+![Homepage](./assets/homepage.png)
 
-*(Drop your image files into an `/assets` folder and swap in the paths above — the table will render them automatically.)*
+### 📊 Overview
+![Overview](./assets/overview.png)
+
+### 🚗 Vehicle Type
+![Vehicle Type](./assets/vehicle_type.png)
+
+### 💰 Revenue
+![Revenue](./assets/revenue.png)
+
+### ❌ Cancellation
+![Cancellation](./assets/cancellation.png)
+
+### ⭐ Rating
+![Rating](./assets/rating.png)
+
+### 🧩 Summary
+![Summary](./assets/summary.png)
 
 ---
 
