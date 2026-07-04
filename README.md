@@ -50,16 +50,17 @@ I built a **multi-page, fully interactive Power BI report** that:
 
 ## ▶️ Live Dashboard
 
-> 🔗 **[Click here to view / interact with the dashboard](#)**
-> *(Replace this link with your published Power BI URL — e.g. Power BI Service, Power BI Publish to Web, or a hosted `.pdf`/`.pbix` link)*
+> 🔗 **[Click here to view the live Power BI Dashboard](https://app.powerbi.com/groups/me/dashboards/a7c239d5-ad56-4836-93c1-64b0c8ecf561?experience=power-bi)**
+>
+> 🔗 **[Click here to view the live Power BI Report](https://app.powerbi.com/groups/me/reports/ce1f3be8-c3ff-4f55-8257-3fdb02de6fac/8151a405d15c03916a99?experience=power-bi)**
+>
+> *(Note: these links require a Power BI account with access to view. If you don't have access, use the screenshots below or download the `.pbix` file to explore it in Power BI Desktop.)*
 
 Or download and explore it yourself: [`TaxiFair_Report-PowerBI.pbix`](./TaxiFair_Report-PowerBI.pbix)
 
 ---
 
 ## 🖼️ Dashboard Preview
-
-> 📷 *Screenshots go here — add each page as you finalize it.*
 
 ### 🏠 Homepage
 ![Homepage](./assets/homepage.png)
@@ -193,13 +194,13 @@ Taxi-Fair-Analysis/
 ├── rideBookings.csv                 # Raw dataset (~150K rows)
 ├── assets/
 │   ├── logo.png                     # Project logo
-│   ├── homepage.png                 # Screenshot placeholder
-│   ├── overview.png                 # Screenshot placeholder
-│   ├── vehicle_type.png             # Screenshot placeholder
-│   ├── revenue.png                  # Screenshot placeholder
-│   ├── cancellation.png             # Screenshot placeholder
-│   ├── rating.png                   # Screenshot placeholder
-│   └── summary.png                  # Screenshot placeholder
+│   ├── homepage.png                 # Homepage dashboard screenshot
+│   ├── overview.png                 # Overview page screenshot
+│   ├── vehicle_type.png             # Vehicle Type page screenshot
+│   ├── revenue.png                  # Revenue page screenshot
+│   ├── cancellation.png             # Cancellation page screenshot
+│   ├── rating.png                   # Rating page screenshot
+│   └── summary.png                  # Summary page screenshot
 └── README.md                        # You're here!
 ```
 
@@ -241,11 +242,8 @@ If you're a recruiter or hiring manager reviewing this project, feel free to ope
 
 ### 📬 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
-
-*(Add your personal links above)*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garv-kumar-sharma)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garvdhiman2004@gmail.com)
 
 </div>
 
